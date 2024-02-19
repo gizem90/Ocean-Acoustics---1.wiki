@@ -6,3 +6,5 @@ $Since \begin{math} H(\omega) \end{math} is the frequency response of an ideal l
 $sigma{y_v^2}
 
 $`\sqrt{\$4}`$
+
+$`sigma{y_v^2}`$
